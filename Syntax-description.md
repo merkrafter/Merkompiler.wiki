@@ -3,9 +3,7 @@ This formal grammar was not created by me, but given by my professor.
 
 * class = "class" ident classbody.
 * classbody = "{" declarations "}".
-* declarations = {"final" type ident "=" expression ";"}
-* { type ident ";"}
-* {method_declaration}.
+* declarations = {"final" type ident "=" expression ";"} { type ident ";"} {method_declaration}.
 * method_declaration = method_head method_body.
 * method_head = "public" method_type ident formal_parameters.
 * method_type = "void" | type.
